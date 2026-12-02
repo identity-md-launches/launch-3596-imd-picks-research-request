@@ -9,3 +9,9 @@ Source timestamps are retrieval times unless explicitly labeled as publisher upd
 Repository limitation: the required forced staging was attempted after each event, but Git could not create its index lock because its metadata is on a read-only filesystem. No commits could be created. The root `.gitignore` explicitly includes `artifacts/` so both deliverables appear in the untracked-file listing for collection.
 
 Local verification passed for required event headings/order and Agent section, event IDs and start times, citation timestamp syntax, Markdown table structure, PP/PK denominator arithmetic and intervening off-days. These checks are structural and arithmetic only; they do not establish the truth of source claims or count as independent risk review.
+
+## Stage 2 market research
+
+See [specialist-markets.md](specialist-markets.md) for the three games’ pregame sportsbook quotes, settlement terms, observed snapshot differences and market coverage gaps. Retrieval and publication times describe the evidence available to this seat. Exact book quote times and live ticket availability were generally unverified. Regional and secondary quotes are labeled. Probability modeling, EV and final pick selection are outside this stage.
+
+The workspace’s read-only Git index blocked forced staging for all three events. The market report is present in the working tree. It requires no software dependencies to read offline.
