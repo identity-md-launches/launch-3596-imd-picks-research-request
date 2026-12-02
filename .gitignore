@@ -1,0 +1,3 @@
+# Keep the requested research deliverables visible to repository collectors.
+!artifacts/
+!artifacts/**
